@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Go Green Club Registration</title>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-image: url('https://images.pexels.com/photos/167684/pexels-photo-167684.jpeg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+form{
+    width: 420px;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 28px;
+    border-radius: 18px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 18px rgba(0, 80, 0, 0.5);
+    border: 2px solid #1f7a2c;
+}
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0c380f;
+    font-size: 28px;
+    font-weight: 700;
+    text-shadow: 1px 1px 2px #99ffbb;
+}
+label{
+    font-weight: 600;
+    color: #0a3d13;
+}
+input, select, textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 18px;
+    border: 2px solid #2d7038;
+    border-radius: 8px;
+    outline: none;
+    background: #ebffef;
+}
+input:focus, select:focus, textarea:focus{
+    border-color: #1a912b;
+    box-shadow: 0px 0px 8px rgba(32, 155, 56, 0.7);
+}
+.radio-group label{
+    margin-right: 10px;
+    font-weight: 500;
+}
+textarea{
+    height: 90px;
+    resize: none;
+}
+
+/* Buttons */
+button{
+    width: 48%;
+    padding: 12px;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+#submit-btn{
+    background: linear-gradient(to right,#1c7e2d,#27c84f);
+}
+#reset-btn{
+    background: linear-gradient(to right,#b73434,#ff4d4d);
+}
+#submit-btn:hover{
+    transform: scale(1.05);
+    background:#136620;
+}
+#reset-btn:hover{
+    transform: scale(1.05);
+    background:#992020;
+}
+</style>
+
+</head>
+<body>
+
+<form>
+    <h2>🌱 Go Green Club Registration 🌱</h2>
+
+    <label>Full Name :</label>
+    <input type="text" placeholder="Enter your full name" required>
+
+    <label>PRN Number :</label>
+    <input type="text" placeholder="Enter your PRN (min 10 digits)" minlength="10" required>
+
+    <label>Mobile Number :</label>
+    <input type="tel" placeholder="Enter 10-digit mobile number" maxlength="10" required>
+
+    <label>Email ID :</label>
+    <input type="email" placeholder="Enter your email" required>
+
+    <label>Select Branch :</label>
+    <select required>
+        <option value="">-- Choose Branch --</option>
+        <option>CSE</option>
+        <option>IT</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>ME</option>
+        <option>CE</option>
+        <option>AIML</option>
+        <option>Data Science</option>
+        <option>Other B.Tech Branch</option>
+    </select>
+
+    <label>Select Division :</label>
+    <div class="radio-group">
+        <label><input type="radio" name="division" required> A</label>
+        <label><input type="radio" name="division"> B</label>
+        <label><input type="radio" name="division"> C</label>
+        <label><input type="radio" name="division"> D</label>
+        <label><input type="radio" name="division"> E</label>
+        <label><input type="radio" name="division"> F</label>
+        <label><input type="radio" name="division"> G</label>
+        <label><input type="radio" name="division"> H</label>
+    </div>
+
+    <label>Your Opinion for Go Green :</label>
+    <textarea placeholder="Write your thoughts about saving nature..." required></textarea>
+
+    <div style="display: flex; justify-content: space-between;">
+        <button type="submit" id="submit-btn">Submit ✅</button>
+        <button type="reset" id="reset-btn">Reset ❌</button>
+    </div>
+</form>
+
+</body>
+</html>
